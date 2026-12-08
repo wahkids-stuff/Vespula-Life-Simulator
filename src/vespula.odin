@@ -1,13 +1,9 @@
 package main
 
+import "utils"
 import rl "vendor:raylib"
 
-Bee :: struct {
-    pos:    rl.Vector2,
-    speed:  f32,
-    health: int,
-    color:  rl.Color,
-}
+
 movecheck :: proc(bee:^Bee) {
     if rl.IsKeyDown(.W) {
         bee.pos.y -= bee.speed
